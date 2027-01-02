@@ -47,13 +47,13 @@
 ### sbt
 
 ```scala
-libraryDependencies += "com.visorcraft" %% "mongreldb-scala" % "0.71.1"
+libraryDependencies += "com.visorcraft" %% "mongreldb-scala" % "0.72.0"
 ```
 
 ### scala-cli
 
 ```scala
-//> using dep com.visorcraft::mongreldb-scala:0.71.1
+//> using dep com.visorcraft::mongreldb-scala:0.72.0
 ```
 
 ## Examples
@@ -270,7 +270,7 @@ on `PATH`:
 ```sh
 mkdir -p bin
 curl -fsSL -o bin/mongreldb-server \
-  https://github.com/visorcraft/MongrelDB/releases/download/v0.71.1/mongreldb-server-linux-x64
+  https://github.com/visorcraft/MongrelDB/releases/download/v0.72.0/mongreldb-server-linux-x64
 chmod +x bin/mongreldb-server
 ```
 
